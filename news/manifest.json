@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-11-29-zambia-cholera-outbreak-feb-2026",
+    "title": "Zambia: Cholera Outbreak - Feb 2026",
+    "date": "2026-11-29",
+    "summary": "Affected country: Zambia Glide: EP-2026-000029-ZMB Zambia has been experiencing the cholera outbreak since 5th August 2025. The first case was detected at Chipwa Health post bordering Tanzania in a region that was experiencing cholera then. Within a few weeks, the disease spread…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2026-000029-zmb"
+      }
+    ]
+  },
+  {
+    "slug": "2026-11-29-m-4-0-5-km-wsw-of-hermosa-beach-ca",
+    "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
+    "date": "2026-11-29",
+    "summary": "A magnitude 4.0 earthquake struck 5 km WSW of Hermosa Beach, CA, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168"
+      }
+    ]
+  },
+  {
     "slug": "2026-11-28-m-4-5-6-km-wsw-of-manhattan-beach-ca",
     "title": "M 4.5 - 6 km WSW of Manhattan Beach, CA",
     "date": "2026-11-28",
@@ -452,30 +476,6 @@
       {
         "name": "USGS — Significant Earthquakes",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u0xi"
-      }
-    ]
-  },
-  {
-    "slug": "2026-10-07-m-5-5-92-km-nnw-of-aleneva-alaska",
-    "title": "M 5.5 - 92 km NNW of Aleneva, Alaska",
-    "date": "2026-10-07",
-    "summary": "A magnitude 5.5 earthquake struck 92 km NNW of Aleneva, Alaska, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026tuxgky"
-      }
-    ]
-  },
-  {
-    "slug": "2026-10-02-m-4-7-5-km-nne-of-korumburra-australia",
-    "title": "M 4.7 - 5 km NNE of Korumburra, Australia",
-    "date": "2026-10-02",
-    "summary": "A magnitude 4.7 earthquake struck 5 km NNE of Korumburra, Australia, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000tz1y"
       }
     ]
   }
