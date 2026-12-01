@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-12-01-somalia-dengue-outbreak-feb-2026",
+    "title": "Somalia: Dengue Outbreak - Feb 2026",
+    "date": "2026-12-01",
+    "summary": "Affected country: Somalia Glide: EP-2026-000039-SOM As of early 2026, health authorities have reported a sharp increase in mosquito-borne infections compared to previous years, raising alarm among public health. The disease has spread across multiple regions, particularly in…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2026-000039-som"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-01-m-4-4-18-km-se-of-silver-springs-nevada",
+    "title": "M 4.4 - 18 km SE of Silver Springs, Nevada",
+    "date": "2026-12-01",
+    "summary": "A magnitude 4.4 earthquake struck 18 km SE of Silver Springs, Nevada, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927657"
+      }
+    ]
+  },
+  {
     "slug": "2026-11-29-zambia-cholera-outbreak-feb-2026",
     "title": "Zambia: Cholera Outbreak - Feb 2026",
     "date": "2026-11-29",
@@ -452,30 +476,6 @@
       {
         "name": "USGS — Significant Earthquakes",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u1cf"
-      }
-    ]
-  },
-  {
-    "slug": "2026-10-09-m-7-7-12-km-wsw-of-pitaloza-arriba-panama",
-    "title": "M 7.7 - 12 km WSW of Pitaloza Arriba, Panama",
-    "date": "2026-10-09",
-    "summary": "A magnitude 7.7 earthquake struck 12 km WSW of Pitaloza Arriba, Panama, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u18k"
-      }
-    ]
-  },
-  {
-    "slug": "2026-10-08-m-6-3-102-km-ne-of-norsup-vanuatu",
-    "title": "M 6.3 - 102 km NE of Norsup, Vanuatu",
-    "date": "2026-10-08",
-    "summary": "A magnitude 6.3 earthquake struck 102 km NE of Norsup, Vanuatu, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u0xi"
       }
     ]
   }
