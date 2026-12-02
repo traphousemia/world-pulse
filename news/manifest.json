@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-12-02-guatemala-measles-outbreak-jan-2026",
+    "title": "Guatemala: Measles Outbreak - Jan 2026",
+    "date": "2026-12-02",
+    "summary": "Affected country: Guatemala Glide: EP-2026-000012-GTM On 2 January 2026, Guatemala was officially notified of a confirmed measles case involving a 24 year old male patient, of Salvadoran nationality and resident in El Salvador, with onset of rash on 24 December 2025 and…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2026-000012-gtm"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-02-m-4-8-9-km-nw-of-point-mackenzie-alaska",
+    "title": "M 4.8 - 9 km NW of Point MacKenzie, Alaska",
+    "date": "2026-12-02",
+    "summary": "A magnitude 4.8 earthquake struck 9 km NW of Point MacKenzie, Alaska, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-01-somalia-dengue-outbreak-feb-2026",
     "title": "Somalia: Dengue Outbreak - Feb 2026",
     "date": "2026-12-01",
@@ -452,30 +476,6 @@
       {
         "name": "USGS — Significant Earthquakes",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u18x"
-      }
-    ]
-  },
-  {
-    "slug": "2026-10-11-m-6-6-14-km-w-of-r-o-grande-panama",
-    "title": "M 6.6 - 14 km W of Río Grande, Panama",
-    "date": "2026-10-11",
-    "summary": "A magnitude 6.6 earthquake struck 14 km W of Río Grande, Panama, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u19w"
-      }
-    ]
-  },
-  {
-    "slug": "2026-10-10-m-6-0-7-km-n-of-la-tronosa-panama",
-    "title": "M 6.0 - 7 km N of La Tronosa, Panama",
-    "date": "2026-10-10",
-    "summary": "A magnitude 6.0 earthquake struck 7 km N of La Tronosa, Panama, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u1cf"
       }
     ]
   }
