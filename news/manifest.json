@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-12-03-burkina-faso-measles-outbreak-jan-2026",
+    "title": "Burkina Faso: Measles Outbreak - Jan 2026",
+    "date": "2026-12-03",
+    "summary": "Affected country: Burkina Faso Glide: EP-2026-000176-BFA Between 1 January and 8 March, health authorities reported 3,234 measles cases and one death across the eastern regions of Goulmou, Sirba, and Tapoa, including 2,683 cases in Matiacoali (Goulmou). This is nearly ten times…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2026-000176-bfa"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-03-m-5-2-33-km-wsw-of-nanwalek-alaska",
+    "title": "M 5.2 - 33 km WSW of Nanwalek, Alaska",
+    "date": "2026-12-03",
+    "summary": "A magnitude 5.2 earthquake struck 33 km WSW of Nanwalek, Alaska, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-02-guatemala-measles-outbreak-jan-2026",
     "title": "Guatemala: Measles Outbreak - Jan 2026",
     "date": "2026-12-02",
@@ -452,30 +476,6 @@
       {
         "name": "USGS — Significant Earthquakes",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u1z5"
-      }
-    ]
-  },
-  {
-    "slug": "2026-10-13-m-6-8-central-mid-atlantic-ridge",
-    "title": "M 6.8 - central Mid-Atlantic Ridge",
-    "date": "2026-10-13",
-    "summary": "A magnitude 6.8 earthquake struck central Mid-Atlantic Ridge, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u214"
-      }
-    ]
-  },
-  {
-    "slug": "2026-10-12-m-5-8-1-km-s-of-el-cacao-panama",
-    "title": "M 5.8 - 1 km S of El Cacao, Panama",
-    "date": "2026-10-12",
-    "summary": "A magnitude 5.8 earthquake struck 1 km S of El Cacao, Panama, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u18x"
       }
     ]
   }
