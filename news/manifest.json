@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-12-04-madagascar-mpox-outbreak-dec-2025",
+    "title": "Madagascar: Mpox Outbreak - Dec 2025",
+    "date": "2026-12-04",
+    "summary": "Affected country: Madagascar Glide: EP-2025-000230-MDG Madagascar’s first documented mpox outbreak, involving clade Ib, began with the detection of an index case on 17 December 2025. The Ministry of Public Health confirmed the outbreak on 30 December. By 12 January 2026, 228…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2025-000230-mdg"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-04-m-4-0-7-km-wsw-of-manhattan-beach-ca",
+    "title": "M 4.0 - 7 km WSW of Manhattan Beach, CA",
+    "date": "2026-12-04",
+    "summary": "A magnitude 4.0 earthquake struck 7 km WSW of Manhattan Beach, CA, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-03-burkina-faso-measles-outbreak-jan-2026",
     "title": "Burkina Faso: Measles Outbreak - Jan 2026",
     "date": "2026-12-03",
@@ -452,30 +476,6 @@
       {
         "name": "USGS — Significant Earthquakes",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u2mq"
-      }
-    ]
-  },
-  {
-    "slug": "2026-10-15-m-6-1-17-km-w-of-r-o-grande-panama",
-    "title": "M 6.1 - 17 km W of Río Grande, Panama",
-    "date": "2026-10-15",
-    "summary": "A magnitude 6.1 earthquake struck 17 km W of Río Grande, Panama, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u1wn"
-      }
-    ]
-  },
-  {
-    "slug": "2026-10-14-m-6-7-central-mid-atlantic-ridge",
-    "title": "M 6.7 - central Mid-Atlantic Ridge",
-    "date": "2026-10-14",
-    "summary": "A magnitude 6.7 earthquake struck central Mid-Atlantic Ridge, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u1z5"
       }
     ]
   }
