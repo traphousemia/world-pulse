@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-12-05-ethiopia-marburg-disease-outbreak-nov-2025",
+    "title": "Ethiopia: Marburg Disease Outbreak - Nov 2025",
+    "date": "2026-12-05",
+    "summary": "Affected country: Ethiopia Glide: EP-2025-000215-ETH Ethiopia’s Ministry of Health has confirmed an outbreak of Marburg virus disease in the South Ethiopia Region, the first of its kind in the country, following laboratory testing of samples from a cluster of suspected cases of…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2025-000215-eth"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-05-m-6-4-fiji-region",
+    "title": "M 6.4 - Fiji region",
+    "date": "2026-12-05",
+    "summary": "A magnitude 6.4 earthquake struck Fiji region, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-04-madagascar-mpox-outbreak-dec-2025",
     "title": "Madagascar: Mpox Outbreak - Dec 2025",
     "date": "2026-12-04",
@@ -452,30 +476,6 @@
       {
         "name": "USGS — Significant Earthquakes",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u3jl"
-      }
-    ]
-  },
-  {
-    "slug": "2026-10-17-m-5-7-48-km-wnw-of-khuzdar-pakistan",
-    "title": "M 5.7 - 48 km WNW of Khuzdar, Pakistan",
-    "date": "2026-10-17",
-    "summary": "A magnitude 5.7 earthquake struck 48 km WNW of Khuzdar, Pakistan, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u2y1"
-      }
-    ]
-  },
-  {
-    "slug": "2026-10-16-m-6-9-76-km-ne-of-ozernovskiy-russia",
-    "title": "M 6.9 - 76 km NE of Ozernovskiy, Russia",
-    "date": "2026-10-16",
-    "summary": "A magnitude 6.9 earthquake struck 76 km NE of Ozernovskiy, Russia, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u2mq"
       }
     ]
   }
