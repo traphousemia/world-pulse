@@ -1,5 +1,17 @@
 [
   {
+    "slug": "2026-12-06-m-6-8-4-km-ese-of-nueva-palestina-mexico",
+    "title": "M 6.8 - 4 km ESE of Nueva Palestina, Mexico",
+    "date": "2026-12-06",
+    "summary": "A magnitude 6.8 earthquake struck 4 km ESE of Nueva Palestina, Mexico, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-05-ethiopia-marburg-disease-outbreak-nov-2025",
     "title": "Ethiopia: Marburg Disease Outbreak - Nov 2025",
     "date": "2026-12-05",
@@ -464,18 +476,6 @@
       {
         "name": "USGS — Significant Earthquakes",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u43g"
-      }
-    ]
-  },
-  {
-    "slug": "2026-10-20-m-6-3-197-km-nw-of-port-olry-vanuatu",
-    "title": "M 6.3 - 197 km NW of Port-Olry, Vanuatu",
-    "date": "2026-10-20",
-    "summary": "A magnitude 6.3 earthquake struck 197 km NW of Port-Olry, Vanuatu, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u3jl"
       }
     ]
   }
