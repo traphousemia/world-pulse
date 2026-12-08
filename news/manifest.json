@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-12-08-cuba-arboviral-outbreak-oct-2025",
+    "title": "Cuba: Arboviral Outbreak - Oct 2025",
+    "date": "2026-12-08",
+    "summary": "Affected country: Cuba Glide: EP-2025-000200-CUB In October 2025, the Ministry of Public Health (MINSAP) officially declared a complex arboviral outbreak in Cuba, involving Dengue, Oropouche, and Chikungunya viruses. All 15 provinces are affected to varying degrees, with the…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2025-000200-cub"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-08-m-7-4-295-km-ese-of-attu-station-alaska",
+    "title": "M 7.4 - 295 km ESE of Attu Station, Alaska",
+    "date": "2026-12-08",
+    "summary": "A magnitude 7.4 earthquake struck 295 km ESE of Attu Station, Alaska, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-06-m-6-8-4-km-ese-of-nueva-palestina-mexico",
     "title": "M 6.8 - 4 km ESE of Nueva Palestina, Mexico",
     "date": "2026-12-06",
@@ -452,30 +476,6 @@
       {
         "name": "USGS — Significant Earthquakes",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4r9"
-      }
-    ]
-  },
-  {
-    "slug": "2026-10-24-m-6-3-170-km-nw-of-port-olry-vanuatu",
-    "title": "M 6.3 - 170 km NW of Port-Olry, Vanuatu",
-    "date": "2026-10-24",
-    "summary": "A magnitude 6.3 earthquake struck 170 km NW of Port-Olry, Vanuatu, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4jb"
-      }
-    ]
-  },
-  {
-    "slug": "2026-10-22-m-7-0-191-km-ene-of-nagqu-china",
-    "title": "M 7.0 - 191 km ENE of Nagqu, China",
-    "date": "2026-10-22",
-    "summary": "A magnitude 7.0 earthquake struck 191 km ENE of Nagqu, China, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u43g"
       }
     ]
   }
