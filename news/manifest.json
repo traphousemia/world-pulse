@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-12-08-dr-congo-ebola-outbreak-sep-2025",
+    "title": "DR Congo: Ebola Outbreak - Sep 2025",
+    "date": "2026-12-08",
+    "summary": "Affected country: Democratic Republic of the Congo Glide: EP-2025-000157-COD Health authorities in the Democratic Republic of the Congo have declared an outbreak of Ebola virus disease in Kasai Province where 28 suspected cases and 15 deaths, including four health workers, have…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2025-000157-cod"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-08-m-3-7-9-km-wsw-of-hermosa-beach-ca",
+    "title": "M 3.7 - 9 km WSW of Hermosa Beach, CA",
+    "date": "2026-12-08",
+    "summary": "A magnitude 3.7 earthquake struck 9 km WSW of Hermosa Beach, CA, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586944"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-08-cuba-arboviral-outbreak-oct-2025",
     "title": "Cuba: Arboviral Outbreak - Oct 2025",
     "date": "2026-12-08",
@@ -452,30 +476,6 @@
       {
         "name": "USGS — Significant Earthquakes",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ttxz"
-      }
-    ]
-  },
-  {
-    "slug": "2026-10-26-m-6-9-197-km-wnw-of-port-olry-vanuatu",
-    "title": "M 6.9 - 197 km WNW of Port-Olry, Vanuatu",
-    "date": "2026-10-26",
-    "summary": "A magnitude 6.9 earthquake struck 197 km WNW of Port-Olry, Vanuatu, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4j2"
-      }
-    ]
-  },
-  {
-    "slug": "2026-10-25-m-6-5-bonin-islands-japan-region",
-    "title": "M 6.5 - Bonin Islands, Japan region",
-    "date": "2026-10-25",
-    "summary": "A magnitude 6.5 earthquake struck Bonin Islands, Japan region, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000u4r9"
       }
     ]
   }
