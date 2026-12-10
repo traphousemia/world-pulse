@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-12-10-somalia-diphtheria-outbreak-jul-2025",
+    "title": "Somalia: Diphtheria Outbreak - Jul 2025",
+    "date": "2026-12-10",
+    "summary": "Affected country: Somalia Glide: EP-2025-000142-SOM As of July 2025, Somalia particularly Puntland regions of Mudug, Nugal and Bari were grappling with a sustained and intensifying diphtheria outbreak. The disease, a highly contagious yet vaccine-preventable illness, continues…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2025-000142-som"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-10-m-4-0-7-km-wsw-of-manhattan-beach-ca",
+    "title": "M 4.0 - 7 km WSW of Manhattan Beach, CA",
+    "date": "2026-12-10",
+    "summary": "A magnitude 4.0 earthquake struck 7 km WSW of Manhattan Beach, CA, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581824"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-08-dr-congo-ebola-outbreak-sep-2025",
     "title": "DR Congo: Ebola Outbreak - Sep 2025",
     "date": "2026-12-08",
@@ -452,30 +476,6 @@
       {
         "name": "USGS — Significant Earthquakes",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tymu"
-      }
-    ]
-  },
-  {
-    "slug": "2026-11-09-m-6-4-30-km-wsw-of-lata-solomon-islands",
-    "title": "M 6.4 - 30 km WSW of Lata, Solomon Islands",
-    "date": "2026-11-09",
-    "summary": "A magnitude 6.4 earthquake struck 30 km WSW of Lata, Solomon Islands, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tx16"
-      }
-    ]
-  },
-  {
-    "slug": "2026-10-29-m-6-4-southeast-of-easter-island",
-    "title": "M 6.4 - southeast of Easter Island",
-    "date": "2026-10-29",
-    "summary": "A magnitude 6.4 earthquake struck southeast of Easter Island, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000ttxz"
       }
     ]
   }
