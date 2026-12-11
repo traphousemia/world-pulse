@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-12-11-congo-cholera-outbreak-jul-2025",
+    "title": "Congo: Cholera Outbreak - Jul 2025",
+    "date": "2026-12-11",
+    "summary": "Affected country: Congo Glide: EP-2025-000130-COG The Ministry of Health was informed on July 10, 2025 of the appearance of several cases of diarrhea in the health district of Ile de Mbamou, Brazzaville department, clinically accompanied by the following signs: Fever, vomiting…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2025-000130-cog"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-11-m-5-2-8-km-nnw-of-minto-alaska",
+    "title": "M 5.2 - 8 km NNW of Minto, Alaska",
+    "date": "2026-12-11",
+    "summary": "A magnitude 5.2 earthquake struck 8 km NNW of Minto, Alaska, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-10-somalia-diphtheria-outbreak-jul-2025",
     "title": "Somalia: Diphtheria Outbreak - Jul 2025",
     "date": "2026-12-10",
@@ -452,30 +476,6 @@
       {
         "name": "ReliefWeb — Epidemics",
         "url": "https://reliefweb.int/disaster/ep-2026-000174-bgd"
-      }
-    ]
-  },
-  {
-    "slug": "2026-11-18-m-5-3-16-km-ese-of-comand-u-romania",
-    "title": "M 5.3 - 16 km ESE of Comandău, Romania",
-    "date": "2026-11-18",
-    "summary": "A magnitude 5.3 earthquake struck 16 km ESE of Comandău, Romania, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tyw8"
-      }
-    ]
-  },
-  {
-    "slug": "2026-11-16-m-6-6-148-km-wsw-of-tual-indonesia",
-    "title": "M 6.6 - 148 km WSW of Tual, Indonesia",
-    "date": "2026-11-16",
-    "summary": "A magnitude 6.6 earthquake struck 148 km WSW of Tual, Indonesia, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000tymu"
       }
     ]
   }
