@@ -1,5 +1,17 @@
 [
   {
+    "slug": "2026-12-14-m-5-4-73-km-ene-of-dingxi-china",
+    "title": "M 5.4 - 73 km ENE of Dingxi, China",
+    "date": "2026-12-14",
+    "summary": "A magnitude 5.4 earthquake struck 73 km ENE of Dingxi, China, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-13-bangladesh-dengue-outbreak-sep-2026",
     "title": "Bangladesh: Dengue Outbreak - Sep 2026",
     "date": "2026-12-13",
@@ -464,18 +476,6 @@
       {
         "name": "USGS — Significant Earthquakes",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucly"
-      }
-    ]
-  },
-  {
-    "slug": "2026-11-20-guinea-bissau-mpox-outbreak-jul-2026",
-    "title": "Guinea-Bissau: Mpox Outbreak - Jul 2026",
-    "date": "2026-11-20",
-    "summary": "Affected country: Guinea-Bissau Glide: EP-2026-000177-GNB The Ministry of Public Health declared Guinea-Bissau’s first mpox outbreak on 4 July 2026. By 20 July, three laboratory-confirmed cases had been reported: two in Bissau, including the first confirmed case in Cuntum, and…",
-    "sources": [
-      {
-        "name": "ReliefWeb — Epidemics",
-        "url": "https://reliefweb.int/disaster/ep-2026-000177-gnb"
       }
     ]
   }
