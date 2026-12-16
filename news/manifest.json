@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-12-16-central-african-republic-cholera-outbreak-jun-2026",
+    "title": "Central African Republic: Cholera Outbreak - Jun 2026",
+    "date": "2026-12-16",
+    "summary": "Affected country: Central African Republic Glide: EP-2026-000107-CAF On 26 June 2026, the Ministry of Health and Population declared a cholera outbreak after laboratory confirmation of cases in Bimbo and Mbaïki health districts. As of 1 July, 214 suspected cases and 24 community…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2026-000107-caf"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-16-m-6-8-105-km-ne-of-lospalos-timor-leste",
+    "title": "M 6.8 - 105 km NE of Lospalos, Timor Leste",
+    "date": "2026-12-16",
+    "summary": "A magnitude 6.8 earthquake struck 105 km NE of Lospalos, Timor Leste, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucij"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-16-guinea-bissau-mpox-outbreak-jul-2026",
     "title": "Guinea-Bissau: Mpox Outbreak - Jul 2026",
     "date": "2026-12-16",
@@ -452,30 +476,6 @@
       {
         "name": "USGS — Significant Earthquakes",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xhgksb"
-      }
-    ]
-  },
-  {
-    "slug": "2026-11-24-chad-cholera-outbreak-jun-2026",
-    "title": "Chad: Cholera Outbreak - Jun 2026",
-    "date": "2026-11-24",
-    "summary": "Affected country: Chad Glide: EP-2026-000134-TCD On 16 June, the Ministry of Public Health and Prevention declared a cholera outbreak in Karal health district, Haraz-al-Biar department (bordering the Lac province and the far-northern Cameroon region), an area hosting more than…",
-    "sources": [
-      {
-        "name": "ReliefWeb — Epidemics",
-        "url": "https://reliefweb.int/disaster/ep-2026-000134-tcd"
-      }
-    ]
-  },
-  {
-    "slug": "2026-11-24-m-6-5-vanuatu-region",
-    "title": "M 6.5 - Vanuatu region",
-    "date": "2026-11-24",
-    "summary": "A magnitude 6.5 earthquake struck Vanuatu region, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucvm"
       }
     ]
   }
