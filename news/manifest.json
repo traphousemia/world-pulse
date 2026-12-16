@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-12-16-guinea-bissau-mpox-outbreak-jul-2026",
+    "title": "Guinea-Bissau: Mpox Outbreak - Jul 2026",
+    "date": "2026-12-16",
+    "summary": "Affected country: Guinea-Bissau Glide: EP-2026-000177-GNB The Ministry of Public Health declared Guinea-Bissau’s first mpox outbreak on 4 July 2026. By 20 July, three laboratory-confirmed cases had been reported: two in Bissau, including the first confirmed case in Cuntum, and…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2026-000177-gnb"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-16-m-5-9-238-km-sw-of-yanglong-china",
+    "title": "M 5.9 - 238 km SW of Yanglong, China",
+    "date": "2026-12-16",
+    "summary": "A magnitude 5.9 earthquake struck 238 km SW of Yanglong, China, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucly"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-15-malawi-measles-outbreak-jul-2026",
     "title": "Malawi: Measles Outbreak - Jul 2026",
     "date": "2026-12-15",
@@ -452,30 +476,6 @@
       {
         "name": "USGS — Significant Earthquakes",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucvm"
-      }
-    ]
-  },
-  {
-    "slug": "2026-11-22-cameroon-cholera-outbreak-jun-2026",
-    "title": "Cameroon: Cholera Outbreak - Jun 2026",
-    "date": "2026-11-22",
-    "summary": "Affected country: Cameroon Glide: EP-2026-000180-CMR Cameroon's Far North Region is facing a rapidly expanding outbreak. Since late June, more than 1,250 cases and 31 deaths have been reported across nine health districts. The outbreak has already surpassed the scale of recent…",
-    "sources": [
-      {
-        "name": "ReliefWeb — Epidemics",
-        "url": "https://reliefweb.int/disaster/ep-2026-000180-cmr"
-      }
-    ]
-  },
-  {
-    "slug": "2026-11-22-m-6-8-105-km-ne-of-lospalos-timor-leste",
-    "title": "M 6.8 - 105 km NE of Lospalos, Timor Leste",
-    "date": "2026-11-22",
-    "summary": "A magnitude 6.8 earthquake struck 105 km NE of Lospalos, Timor Leste, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucij"
       }
     ]
   }
