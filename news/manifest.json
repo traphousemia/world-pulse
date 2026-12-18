@@ -1,5 +1,17 @@
 [
   {
+    "slug": "2026-12-18-m-7-1-east-of-hokkaido-japan",
+    "title": "M 7.1 - East of Hokkaido, Japan",
+    "date": "2026-12-18",
+    "summary": "A magnitude 7.1 earthquake struck East of Hokkaido, Japan, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-17-cameroon-cholera-outbreak-jun-2026",
     "title": "Cameroon: Cholera Outbreak - Jun 2026",
     "date": "2026-12-17",
@@ -464,18 +476,6 @@
       {
         "name": "ReliefWeb — Epidemics",
         "url": "https://reliefweb.int/disaster/ep-2026-000085-lka"
-      }
-    ]
-  },
-  {
-    "slug": "2026-11-25-m-6-4-mauritius-reunion-region",
-    "title": "M 6.4 - Mauritius - Reunion region",
-    "date": "2026-11-25",
-    "summary": "A magnitude 6.4 earthquake struck Mauritius - Reunion region, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud6h"
       }
     ]
   }
