@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-12-19-chad-cholera-outbreak-jun-2026",
+    "title": "Chad: Cholera Outbreak - Jun 2026",
+    "date": "2026-12-19",
+    "summary": "Affected country: Chad Glide: EP-2026-000134-TCD On 16 June, the Ministry of Public Health and Prevention declared a cholera outbreak in Karal health district, Haraz-al-Biar department (bordering the Lac province and the far-northern Cameroon region), an area hosting more than…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2026-000134-tcd"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-19-m-4-2-10-km-wsw-of-point-mackenzie-alaska",
+    "title": "M 4.2 - 10 km WSW of Point MacKenzie, Alaska",
+    "date": "2026-12-19",
+    "summary": "A magnitude 4.2 earthquake struck 10 km WSW of Point MacKenzie, Alaska, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xhgksb"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-18-m-7-1-east-of-hokkaido-japan",
     "title": "M 7.1 - East of Hokkaido, Japan",
     "date": "2026-12-18",
@@ -452,30 +476,6 @@
       {
         "name": "ReliefWeb — Epidemics",
         "url": "https://reliefweb.int/disaster/ep-2026-000048-bgd"
-      }
-    ]
-  },
-  {
-    "slug": "2026-11-26-m-6-7-7-km-ene-of-carhuamayo-peru",
-    "title": "M 6.7 - 7 km ENE of Carhuamayo, Peru",
-    "date": "2026-11-26",
-    "summary": "A magnitude 6.7 earthquake struck 7 km ENE of Carhuamayo, Peru, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ucfm"
-      }
-    ]
-  },
-  {
-    "slug": "2026-11-25-sri-lanka-dengue-outbreak-may-2026",
-    "title": "Sri Lanka: Dengue Outbreak - May 2026",
-    "date": "2026-11-25",
-    "summary": "Affected country: Sri Lanka Glide: EP-2026-000085-LKA Dengue cases have been on the rise in the country since the beginning of the year. Following a massive seasonal surge triggered by heavy rains in mid-May 2026, the epidemic trajectory accelerated significantly. Driven by the…",
-    "sources": [
-      {
-        "name": "ReliefWeb — Epidemics",
-        "url": "https://reliefweb.int/disaster/ep-2026-000085-lka"
       }
     ]
   }
