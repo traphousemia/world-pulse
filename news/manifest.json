@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-12-20-central-eastern-africa-ebola-outbreak-may-2026",
+    "title": "Central/Eastern Africa: Ebola Outbreak - May 2026",
+    "date": "2026-12-20",
+    "summary": "Affected countries: Democratic Republic of the Congo, Kenya, Nigeria, Uganda Glide: EP-2026-000071-COD On 15 May 2026, the Democratic Republic of the Congo declared its 17th Ebola disease outbreak after laboratory testing confirmed Bundibugyo virus disease in Ituri Province…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2026-000071-cod"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-20-m-5-8-34-km-ese-of-erci-turkey",
+    "title": "M 5.8 - 34 km ESE of Erciş, Turkey",
+    "date": "2026-12-20",
+    "summary": "A magnitude 5.8 earthquake struck 34 km ESE of Erciş, Turkey, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-19-chad-cholera-outbreak-jun-2026",
     "title": "Chad: Cholera Outbreak - Jun 2026",
     "date": "2026-12-19",
@@ -452,30 +476,6 @@
       {
         "name": "ReliefWeb — Epidemics",
         "url": "https://reliefweb.int/disaster/ep-2026-000037-sur"
-      }
-    ]
-  },
-  {
-    "slug": "2026-11-27-m-5-0-10-km-nw-of-pinnacles-ca",
-    "title": "M 5.0 - 10 km NW of Pinnacles, CA",
-    "date": "2026-11-27",
-    "summary": "A magnitude 5.0 earthquake struck 10 km NW of Pinnacles, CA, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75468702"
-      }
-    ]
-  },
-  {
-    "slug": "2026-11-26-bangladesh-measles-outbreak-mar-2026",
-    "title": "Bangladesh: Measles Outbreak - Mar 2026",
-    "date": "2026-11-26",
-    "summary": "Affected country: Bangladesh Glide: EP-2026-000048-BGD The Bangladesh Directorate General of Health Services (DGHS) reported that 118 children have died across the country since March 15 with suspected measles. During the same period, 5,940 children were hospitalised with…",
-    "sources": [
-      {
-        "name": "ReliefWeb — Epidemics",
-        "url": "https://reliefweb.int/disaster/ep-2026-000048-bgd"
       }
     ]
   }
