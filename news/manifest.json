@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-12-21-sri-lanka-dengue-outbreak-may-2026",
+    "title": "Sri Lanka: Dengue Outbreak - May 2026",
+    "date": "2026-12-21",
+    "summary": "Affected country: Sri Lanka Glide: EP-2026-000085-LKA Dengue cases have been on the rise in the country since the beginning of the year. Following a massive seasonal surge triggered by heavy rains in mid-May 2026, the epidemic trajectory accelerated significantly. Driven by the…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2026-000085-lka"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-21-m-6-4-mauritius-reunion-region",
+    "title": "M 6.4 - Mauritius - Reunion region",
+    "date": "2026-12-21",
+    "summary": "A magnitude 6.4 earthquake struck Mauritius - Reunion region, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ud6h"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-20-central-eastern-africa-ebola-outbreak-may-2026",
     "title": "Central/Eastern Africa: Ebola Outbreak - May 2026",
     "date": "2026-12-20",
@@ -452,30 +476,6 @@
       {
         "name": "USGS — Significant Earthquakes",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168"
-      }
-    ]
-  },
-  {
-    "slug": "2026-11-28-m-4-5-6-km-wsw-of-manhattan-beach-ca",
-    "title": "M 4.5 - 6 km WSW of Manhattan Beach, CA",
-    "date": "2026-11-28",
-    "summary": "A magnitude 4.5 earthquake struck 6 km WSW of Manhattan Beach, CA, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581512"
-      }
-    ]
-  },
-  {
-    "slug": "2026-11-27-suriname-chikungunya-virus-outbreak-mar-2026",
-    "title": "Suriname: Chikungunya Virus Outbreak - Mar 2026",
-    "date": "2026-11-27",
-    "summary": "Affected country: Suriname Glide: EP-2026-000037-SUR On March 4, 2026 Suriname's Ministry of Health has confirmed a significant increase in the cases of chikungunya virus (CHIK V) following the previous declaration of outbreak in late January. Based on the Central Laboratory of…",
-    "sources": [
-      {
-        "name": "ReliefWeb — Epidemics",
-        "url": "https://reliefweb.int/disaster/ep-2026-000037-sur"
       }
     ]
   }
