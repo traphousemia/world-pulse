@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-12-23-suriname-chikungunya-virus-outbreak-mar-2026",
+    "title": "Suriname: Chikungunya Virus Outbreak - Mar 2026",
+    "date": "2026-12-23",
+    "summary": "Affected country: Suriname Glide: EP-2026-000037-SUR On March 4, 2026 Suriname's Ministry of Health has confirmed a significant increase in the cases of chikungunya virus (CHIK V) following the previous declaration of outbreak in late January. Based on the Central Laboratory of…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2026-000037-sur"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-23-m-4-0-5-km-wsw-of-hermosa-beach-ca",
+    "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
+    "date": "2026-12-23",
+    "summary": "A magnitude 4.0 earthquake struck 5 km WSW of Hermosa Beach, CA, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-22-bangladesh-measles-outbreak-mar-2026",
     "title": "Bangladesh: Measles Outbreak - Mar 2026",
     "date": "2026-12-22",
@@ -452,30 +476,6 @@
       {
         "name": "USGS — Significant Earthquakes",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji"
-      }
-    ]
-  },
-  {
-    "slug": "2026-12-01-somalia-dengue-outbreak-feb-2026",
-    "title": "Somalia: Dengue Outbreak - Feb 2026",
-    "date": "2026-12-01",
-    "summary": "Affected country: Somalia Glide: EP-2026-000039-SOM As of early 2026, health authorities have reported a sharp increase in mosquito-borne infections compared to previous years, raising alarm among public health. The disease has spread across multiple regions, particularly in…",
-    "sources": [
-      {
-        "name": "ReliefWeb — Epidemics",
-        "url": "https://reliefweb.int/disaster/ep-2026-000039-som"
-      }
-    ]
-  },
-  {
-    "slug": "2026-12-01-m-4-4-18-km-se-of-silver-springs-nevada",
-    "title": "M 4.4 - 18 km SE of Silver Springs, Nevada",
-    "date": "2026-12-01",
-    "summary": "A magnitude 4.4 earthquake struck 18 km SE of Silver Springs, Nevada, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927657"
       }
     ]
   }
