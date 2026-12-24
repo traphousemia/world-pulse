@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-12-24-zambia-cholera-outbreak-feb-2026",
+    "title": "Zambia: Cholera Outbreak - Feb 2026",
+    "date": "2026-12-24",
+    "summary": "Affected country: Zambia Glide: EP-2026-000029-ZMB Zambia has been experiencing the cholera outbreak since 5th August 2025. The first case was detected at Chipwa Health post bordering Tanzania in a region that was experiencing cholera then. Within a few weeks, the disease spread…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2026-000029-zmb"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-24-m-4-4-18-km-se-of-silver-springs-nevada",
+    "title": "M 4.4 - 18 km SE of Silver Springs, Nevada",
+    "date": "2026-12-24",
+    "summary": "A magnitude 4.4 earthquake struck 18 km SE of Silver Springs, Nevada, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00927657"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-23-suriname-chikungunya-virus-outbreak-mar-2026",
     "title": "Suriname: Chikungunya Virus Outbreak - Mar 2026",
     "date": "2026-12-23",
@@ -452,30 +476,6 @@
       {
         "name": "USGS — Significant Earthquakes",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh"
-      }
-    ]
-  },
-  {
-    "slug": "2026-12-02-guatemala-measles-outbreak-jan-2026",
-    "title": "Guatemala: Measles Outbreak - Jan 2026",
-    "date": "2026-12-02",
-    "summary": "Affected country: Guatemala Glide: EP-2026-000012-GTM On 2 January 2026, Guatemala was officially notified of a confirmed measles case involving a 24 year old male patient, of Salvadoran nationality and resident in El Salvador, with onset of rash on 24 December 2025 and…",
-    "sources": [
-      {
-        "name": "ReliefWeb — Epidemics",
-        "url": "https://reliefweb.int/disaster/ep-2026-000012-gtm"
-      }
-    ]
-  },
-  {
-    "slug": "2026-12-02-m-4-8-9-km-nw-of-point-mackenzie-alaska",
-    "title": "M 4.8 - 9 km NW of Point MacKenzie, Alaska",
-    "date": "2026-12-02",
-    "summary": "A magnitude 4.8 earthquake struck 9 km NW of Point MacKenzie, Alaska, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji"
       }
     ]
   }
