@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-12-25-somalia-dengue-outbreak-feb-2026",
+    "title": "Somalia: Dengue Outbreak - Feb 2026",
+    "date": "2026-12-25",
+    "summary": "Affected country: Somalia Glide: EP-2026-000039-SOM As of early 2026, health authorities have reported a sharp increase in mosquito-borne infections compared to previous years, raising alarm among public health. The disease has spread across multiple regions, particularly in…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2026-000039-som"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-25-m-4-8-9-km-nw-of-point-mackenzie-alaska",
+    "title": "M 4.8 - 9 km NW of Point MacKenzie, Alaska",
+    "date": "2026-12-25",
+    "summary": "A magnitude 4.8 earthquake struck 9 km NW of Point MacKenzie, Alaska, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvdqji"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-24-zambia-cholera-outbreak-feb-2026",
     "title": "Zambia: Cholera Outbreak - Feb 2026",
     "date": "2026-12-24",
@@ -452,30 +476,6 @@
       {
         "name": "USGS — Significant Earthquakes",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824"
-      }
-    ]
-  },
-  {
-    "slug": "2026-12-03-burkina-faso-measles-outbreak-jan-2026",
-    "title": "Burkina Faso: Measles Outbreak - Jan 2026",
-    "date": "2026-12-03",
-    "summary": "Affected country: Burkina Faso Glide: EP-2026-000176-BFA Between 1 January and 8 March, health authorities reported 3,234 measles cases and one death across the eastern regions of Goulmou, Sirba, and Tapoa, including 2,683 cases in Matiacoali (Goulmou). This is nearly ten times…",
-    "sources": [
-      {
-        "name": "ReliefWeb — Epidemics",
-        "url": "https://reliefweb.int/disaster/ep-2026-000176-bfa"
-      }
-    ]
-  },
-  {
-    "slug": "2026-12-03-m-5-2-33-km-wsw-of-nanwalek-alaska",
-    "title": "M 5.2 - 33 km WSW of Nanwalek, Alaska",
-    "date": "2026-12-03",
-    "summary": "A magnitude 5.2 earthquake struck 33 km WSW of Nanwalek, Alaska, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh"
       }
     ]
   }
