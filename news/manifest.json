@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-12-26-guatemala-measles-outbreak-jan-2026",
+    "title": "Guatemala: Measles Outbreak - Jan 2026",
+    "date": "2026-12-26",
+    "summary": "Affected country: Guatemala Glide: EP-2026-000012-GTM On 2 January 2026, Guatemala was officially notified of a confirmed measles case involving a 24 year old male patient, of Salvadoran nationality and resident in El Salvador, with onset of rash on 24 December 2025 and…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2026-000012-gtm"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-26-m-5-2-33-km-wsw-of-nanwalek-alaska",
+    "title": "M 5.2 - 33 km WSW of Nanwalek, Alaska",
+    "date": "2026-12-26",
+    "summary": "A magnitude 5.2 earthquake struck 33 km WSW of Nanwalek, Alaska, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xuzgkh"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-25-somalia-dengue-outbreak-feb-2026",
     "title": "Somalia: Dengue Outbreak - Feb 2026",
     "date": "2026-12-25",
@@ -452,30 +476,6 @@
       {
         "name": "USGS — Significant Earthquakes",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"
-      }
-    ]
-  },
-  {
-    "slug": "2026-12-04-madagascar-mpox-outbreak-dec-2025",
-    "title": "Madagascar: Mpox Outbreak - Dec 2025",
-    "date": "2026-12-04",
-    "summary": "Affected country: Madagascar Glide: EP-2025-000230-MDG Madagascar’s first documented mpox outbreak, involving clade Ib, began with the detection of an index case on 17 December 2025. The Ministry of Public Health confirmed the outbreak on 30 December. By 12 January 2026, 228…",
-    "sources": [
-      {
-        "name": "ReliefWeb — Epidemics",
-        "url": "https://reliefweb.int/disaster/ep-2025-000230-mdg"
-      }
-    ]
-  },
-  {
-    "slug": "2026-12-04-m-4-0-7-km-wsw-of-manhattan-beach-ca",
-    "title": "M 4.0 - 7 km WSW of Manhattan Beach, CA",
-    "date": "2026-12-04",
-    "summary": "A magnitude 4.0 earthquake struck 7 km WSW of Manhattan Beach, CA, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824"
       }
     ]
   }
