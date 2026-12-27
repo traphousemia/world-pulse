@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-12-27-burkina-faso-measles-outbreak-jan-2026",
+    "title": "Burkina Faso: Measles Outbreak - Jan 2026",
+    "date": "2026-12-27",
+    "summary": "Affected country: Burkina Faso Glide: EP-2026-000176-BFA Between 1 January and 8 March, health authorities reported 3,234 measles cases and one death across the eastern regions of Goulmou, Sirba, and Tapoa, including 2,683 cases in Matiacoali (Goulmou). This is nearly ten times…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2026-000176-bfa"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-27-m-4-0-7-km-wsw-of-manhattan-beach-ca",
+    "title": "M 4.0 - 7 km WSW of Manhattan Beach, CA",
+    "date": "2026-12-27",
+    "summary": "A magnitude 4.0 earthquake struck 7 km WSW of Manhattan Beach, CA, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41584824"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-26-guatemala-measles-outbreak-jan-2026",
     "title": "Guatemala: Measles Outbreak - Jan 2026",
     "date": "2026-12-26",
@@ -452,30 +476,6 @@
       {
         "name": "USGS — Significant Earthquakes",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"
-      }
-    ]
-  },
-  {
-    "slug": "2026-12-05-ethiopia-marburg-disease-outbreak-nov-2025",
-    "title": "Ethiopia: Marburg Disease Outbreak - Nov 2025",
-    "date": "2026-12-05",
-    "summary": "Affected country: Ethiopia Glide: EP-2025-000215-ETH Ethiopia’s Ministry of Health has confirmed an outbreak of Marburg virus disease in the South Ethiopia Region, the first of its kind in the country, following laboratory testing of samples from a cluster of suspected cases of…",
-    "sources": [
-      {
-        "name": "ReliefWeb — Epidemics",
-        "url": "https://reliefweb.int/disaster/ep-2025-000215-eth"
-      }
-    ]
-  },
-  {
-    "slug": "2026-12-05-m-6-4-fiji-region",
-    "title": "M 6.4 - Fiji region",
-    "date": "2026-12-05",
-    "summary": "A magnitude 6.4 earthquake struck Fiji region, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"
       }
     ]
   }
