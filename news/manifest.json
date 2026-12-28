@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-12-28-madagascar-mpox-outbreak-dec-2025",
+    "title": "Madagascar: Mpox Outbreak - Dec 2025",
+    "date": "2026-12-28",
+    "summary": "Affected country: Madagascar Glide: EP-2025-000230-MDG Madagascar’s first documented mpox outbreak, involving clade Ib, began with the detection of an index case on 17 December 2025. The Ministry of Public Health confirmed the outbreak on 30 December. By 12 January 2026, 228…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2025-000230-mdg"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-28-m-6-4-fiji-region",
+    "title": "M 6.4 - Fiji region",
+    "date": "2026-12-28",
+    "summary": "A magnitude 6.4 earthquake struck Fiji region, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-27-burkina-faso-measles-outbreak-jan-2026",
     "title": "Burkina Faso: Measles Outbreak - Jan 2026",
     "date": "2026-12-27",
@@ -452,30 +476,6 @@
       {
         "name": "ReliefWeb — Epidemics",
         "url": "https://reliefweb.int/disaster/ep-2025-000200-cub"
-      }
-    ]
-  },
-  {
-    "slug": "2026-12-08-m-7-4-295-km-ese-of-attu-station-alaska",
-    "title": "M 7.4 - 295 km ESE of Attu Station, Alaska",
-    "date": "2026-12-08",
-    "summary": "A magnitude 7.4 earthquake struck 295 km ESE of Attu Station, Alaska, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5"
-      }
-    ]
-  },
-  {
-    "slug": "2026-12-06-m-6-8-4-km-ese-of-nueva-palestina-mexico",
-    "title": "M 6.8 - 4 km ESE of Nueva Palestina, Mexico",
-    "date": "2026-12-06",
-    "summary": "A magnitude 6.8 earthquake struck 4 km ESE of Nueva Palestina, Mexico, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"
       }
     ]
   }
