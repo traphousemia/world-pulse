@@ -1,5 +1,17 @@
 [
   {
+    "slug": "2026-12-29-m-6-8-3-km-s-of-nueva-palestina-mexico",
+    "title": "M 6.8 - 3 km S of Nueva Palestina, Mexico",
+    "date": "2026-12-29",
+    "summary": "A magnitude 6.8 earthquake struck 3 km S of Nueva Palestina, Mexico, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-28-madagascar-mpox-outbreak-dec-2025",
     "title": "Madagascar: Mpox Outbreak - Dec 2025",
     "date": "2026-12-28",
@@ -464,18 +476,6 @@
       {
         "name": "USGS — Significant Earthquakes",
         "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586944"
-      }
-    ]
-  },
-  {
-    "slug": "2026-12-08-cuba-arboviral-outbreak-oct-2025",
-    "title": "Cuba: Arboviral Outbreak - Oct 2025",
-    "date": "2026-12-08",
-    "summary": "Affected country: Cuba Glide: EP-2025-000200-CUB In October 2025, the Ministry of Public Health (MINSAP) officially declared a complex arboviral outbreak in Cuba, involving Dengue, Oropouche, and Chikungunya viruses. All 15 provinces are affected to varying degrees, with the…",
-    "sources": [
-      {
-        "name": "ReliefWeb — Epidemics",
-        "url": "https://reliefweb.int/disaster/ep-2025-000200-cub"
       }
     ]
   }
