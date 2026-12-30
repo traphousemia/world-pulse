@@ -1,5 +1,17 @@
 [
   {
+    "slug": "2026-12-30-ethiopia-marburg-disease-outbreak-nov-2025",
+    "title": "Ethiopia: Marburg Disease Outbreak - Nov 2025",
+    "date": "2026-12-30",
+    "summary": "Affected country: Ethiopia Glide: EP-2025-000215-ETH Ethiopia’s Ministry of Health has confirmed an outbreak of Marburg virus disease in the South Ethiopia Region, the first of its kind in the country, following laboratory testing of samples from a cluster of suspected cases of…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2025-000215-eth"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-29-m-6-8-3-km-s-of-nueva-palestina-mexico",
     "title": "M 6.8 - 3 km S of Nueva Palestina, Mexico",
     "date": "2026-12-29",
@@ -464,18 +476,6 @@
       {
         "name": "ReliefWeb — Epidemics",
         "url": "https://reliefweb.int/disaster/ep-2025-000157-cod"
-      }
-    ]
-  },
-  {
-    "slug": "2026-12-08-m-3-7-9-km-wsw-of-hermosa-beach-ca",
-    "title": "M 3.7 - 9 km WSW of Hermosa Beach, CA",
-    "date": "2026-12-08",
-    "summary": "A magnitude 3.7 earthquake struck 9 km WSW of Hermosa Beach, CA, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586944"
       }
     ]
   }
