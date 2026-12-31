@@ -1,5 +1,29 @@
 [
   {
+    "slug": "2026-12-31-cuba-arboviral-outbreak-oct-2025",
+    "title": "Cuba: Arboviral Outbreak - Oct 2025",
+    "date": "2026-12-31",
+    "summary": "Affected country: Cuba Glide: EP-2025-000200-CUB In October 2025, the Ministry of Public Health (MINSAP) officially declared a complex arboviral outbreak in Cuba, involving Dengue, Oropouche, and Chikungunya viruses. All 15 provinces are affected to varying degrees, with the…",
+    "sources": [
+      {
+        "name": "ReliefWeb — Epidemics",
+        "url": "https://reliefweb.int/disaster/ep-2025-000200-cub"
+      }
+    ]
+  },
+  {
+    "slug": "2026-12-31-m-3-7-9-km-wsw-of-hermosa-beach-ca",
+    "title": "M 3.7 - 9 km WSW of Hermosa Beach, CA",
+    "date": "2026-12-31",
+    "summary": "A magnitude 3.7 earthquake struck 9 km WSW of Hermosa Beach, CA, per USGS.",
+    "sources": [
+      {
+        "name": "USGS — Significant Earthquakes",
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586944"
+      }
+    ]
+  },
+  {
     "slug": "2026-12-30-ethiopia-marburg-disease-outbreak-nov-2025",
     "title": "Ethiopia: Marburg Disease Outbreak - Nov 2025",
     "date": "2026-12-30",
@@ -452,30 +476,6 @@
       {
         "name": "ReliefWeb — Epidemics",
         "url": "https://reliefweb.int/disaster/ep-2025-000142-som"
-      }
-    ]
-  },
-  {
-    "slug": "2026-12-10-m-4-0-7-km-wsw-of-manhattan-beach-ca",
-    "title": "M 4.0 - 7 km WSW of Manhattan Beach, CA",
-    "date": "2026-12-10",
-    "summary": "A magnitude 4.0 earthquake struck 7 km WSW of Manhattan Beach, CA, per USGS.",
-    "sources": [
-      {
-        "name": "USGS — Significant Earthquakes",
-        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581824"
-      }
-    ]
-  },
-  {
-    "slug": "2026-12-08-dr-congo-ebola-outbreak-sep-2025",
-    "title": "DR Congo: Ebola Outbreak - Sep 2025",
-    "date": "2026-12-08",
-    "summary": "Affected country: Democratic Republic of the Congo Glide: EP-2025-000157-COD Health authorities in the Democratic Republic of the Congo have declared an outbreak of Ebola virus disease in Kasai Province where 28 suspected cases and 15 deaths, including four health workers, have…",
-    "sources": [
-      {
-        "name": "ReliefWeb — Epidemics",
-        "url": "https://reliefweb.int/disaster/ep-2025-000157-cod"
       }
     ]
   }
